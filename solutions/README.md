@@ -10,6 +10,8 @@
  • [Day 06](2015/year2015day06/year2015day06.go)
  • [Day 07](2015/year2015day07/year2015day07.go)
 
+## 2021
+
 ## 2024
 
 [Day 01](2024/year2024day01/year2024day01.go)
@@ -50,4 +52,8 @@
  • [Day 10](2025/year2025day10/year2025day10.go)
  • [Day 11](2025/year2025day11/year2025day11.go)
  • [Day 12](2025/year2025day12/year2025day12.go)
+
+## 2026
+
+[Day 01](2026/year2026day01/year2026day01.go)
 
