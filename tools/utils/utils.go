@@ -3,6 +3,7 @@ package utils
 import (
 	"bufio"
 	"errors"
+	"fmt"
 	"strings"
 	"time"
 )
@@ -36,6 +37,24 @@ func ResetGrid[T any](grid [][]T, val T) {
 		for j := range grid[i] {
 			grid[i][j] = val
 		}
+	}
+}
+
+func ParseGrid(input string) [][]rune {
+	lines := Lines(input)
+	grid := make([][]rune, len(lines))
+	for y, line := range lines {
+		grid[y] = []rune(line)
+	}
+	return grid
+}
+
+func PrintGrid(grid [][]rune) {
+	for y := range grid {
+		for x := range grid[y] {
+			fmt.Printf("%c", grid[y][x])
+		}
+		fmt.Println()
 	}
 }
 

@@ -45,4 +45,5 @@ import (
 	_ "github.com/polarfish/advent-of-code-go/solutions/2025/year2025day12"
 	_ "github.com/polarfish/advent-of-code-go/solutions/2026/year2026day01"
 	_ "github.com/polarfish/advent-of-code-go/solutions/2026/year2026day02"
+	_ "github.com/polarfish/advent-of-code-go/solutions/2026/year2026day03"
 )
