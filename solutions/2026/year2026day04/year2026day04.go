@@ -39,8 +39,7 @@ main:
 	for ; size < len(runes); size++ {
 		for i := 0; i < size; i++ {
 			r := runes[i]
-			j := i + size
-			for j < len(runes) {
+			for j := i + size; j < len(runes); j += size {
 				r2 := runes[j]
 
 				if r != '?' && r2 != '?' && r != r2 {
@@ -50,8 +49,6 @@ main:
 				if r == '?' {
 					r = r2
 				}
-
-				j += size
 			}
 		}
 		break main
