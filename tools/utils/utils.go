@@ -16,7 +16,7 @@ var ErrIterSafetyLimit = errors.New("reached iterations safety limit")
 
 func Lines(input string) []string {
 	var lines []string
-	reader := strings.NewReader(strings.Trim(input, "\n\r"))
+	reader := strings.NewReader(strings.TrimSpace(input))
 	scanner := bufio.NewScanner(reader)
 	for scanner.Scan() {
 		lines = append(lines, scanner.Text())
