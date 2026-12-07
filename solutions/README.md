@@ -58,4 +58,5 @@
  • [Day 03](2026/year2026day03/year2026day03.go)
  • [Day 04](2026/year2026day04/year2026day04.go)
  • [Day 05](2026/year2026day05/year2026day05.go)
+ • [Day 07](2026/year2026day07/year2026day07.go)
 
